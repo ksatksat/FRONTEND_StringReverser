@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>String Reverser</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            /*background-color: #f4f4f4;*/
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-image: url("img/stained-glass-wallpaper-in-dawn-3600-mm-architextures.jpg");
+            background-repeat: repeat;
+        }
+
+        .container {
+            background: #fff;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+            width: 300px;
+            text-align: center;
+        }
+
+        input[type="text"] {
+            width: 100%;
+            padding: 0.5rem;
+            margin-bottom: 1rem;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        button {
+            padding: 0.5rem 1rem;
+            border: none;
+            background: #007BFF;
+            color: #fff;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #0056b3;
+        }
+
+        .result {
+            margin-top: 1rem;
+            font-weight: bold;
+            word-wrap: break-word;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>String Reverser</h1>
+        <input type="text" id="inputString" placeholder="Enter text here">
+        <button id="reverseButton">Reverse String</button>
+        <div class="result" id="result"></div>
+    </div>
+    <script>
+        document.getElementById('reverseButton').addEventListener('click', () => {
+            const str = document.getElementById('inputString').value;
+            const reversed = str.split('').reverse().join('');
+            document.getElementById('result').textContent = reversed;
+        });
+    </script>
+</body>
+
+</html>
